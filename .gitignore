@@ -1,0 +1,33 @@
+# =========================
+# Python (Backend)
+# =========================
+backend/venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+.env
+
+# =========================
+# React / Node (Frontend)
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Environment files
+# =========================
+.env.*
